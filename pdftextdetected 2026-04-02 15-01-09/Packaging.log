@@ -1,0 +1,117 @@
+2026-04-02 09:30:58 +0000  Initial pipeline context: <IDEDistributionProcessingPipelineContext: 0x3278a3c30; archive(resolved)="<IDEArchive: 0x60001d8dcaf0>", distributionTask(resolved)="2", distributionDestination(resolved)="1", distributionMethod(resolved)="<IDEDistributionMethodDevelopmentSigned: 0x60000b1a7fc0>", team(resolved)="<IDEProvisioningDisambiguatableBasicTeam: 0x600016dd03c0; teamID='9N8RPLXA4W', teamName='CENTRE FOR DEVELOPMENT OF ADVANCED COMPUTING', teamType='Company', username='mkchaithanya@cdac.in', isFreeProvisioningTeam='0'>">
+	Chain (16, self inclusive):
+	<IDEDistributionProcessingPipelineContext: 0x3278a3c30; archive = "<IDEArchive: 0x60001d8dcaf0>", distributionMethod="<IDEDistributionMethodDevelopmentSigned: 0x60000b1a7fc0>", team="<IDEProvisioningDisambiguatableBasicTeam: 0x600016dd03c0; teamID='9N8RPLXA4W', teamName='CENTRE FOR DEVELOPMENT OF ADVANCED COMPUTING', teamType='Company', username='mkchaithanya@cdac.in', isFreeProvisioningTeam='0'>">
+	<IDEDistributionProcessingPipelineContext: 0x32788dab0; archive = "<IDEArchive: 0x60001d8dcaf0>", distributionMethod="<IDEDistributionMethodDevelopmentSigned: 0x60000b1a7fc0>", team="<IDEProvisioningDisambiguatableBasicTeam: 0x600016dd03c0; teamID='9N8RPLXA4W', teamName='CENTRE FOR DEVELOPMENT OF ADVANCED COMPUTING', teamType='Company', username='mkchaithanya@cdac.in', isFreeProvisioningTeam='0'>">
+	<IDEDistributionContext: 0x37c589e60; archive = "<IDEArchive: 0x60001d8dcaf0>", distributionMethod="<IDEDistributionMethodDevelopmentSigned: 0x60000b1a7fc0>", team="<IDEProvisioningDisambiguatableBasicTeam: 0x600016dd03c0; teamID='9N8RPLXA4W', teamName='CENTRE FOR DEVELOPMENT OF ADVANCED COMPUTING', teamType='Company', username='mkchaithanya@cdac.in', isFreeProvisioningTeam='0'>">
+	<IDEDistributionContext: 0x360d5c7d0; archive = "<IDEArchive: 0x60001d8dcaf0>", distributionMethod="<IDEDistributionMethodDevelopmentSigned: 0x60000b1a7fc0>", team="<IDEProvisioningDisambiguatableBasicTeam: 0x600016dd03c0; teamID='9N8RPLXA4W', teamName='CENTRE FOR DEVELOPMENT OF ADVANCED COMPUTING', teamType='Company', username='mkchaithanya@cdac.in', isFreeProvisioningTeam='0'>">
+	<IDEDistributionContext: 0x340a1c700; archive = "<IDEArchive: 0x60001d8dcaf0>", distributionMethod="<IDEDistributionMethodDevelopmentSigned: 0x60000b1a7fc0>", team="<IDEProvisioningDisambiguatableBasicTeam: 0x600016dd03c0; teamID='9N8RPLXA4W', teamName='CENTRE FOR DEVELOPMENT OF ADVANCED COMPUTING', teamType='Company', username='mkchaithanya@cdac.in', isFreeProvisioningTeam='0'>">
+	<IDEDistributionContext: 0x32731aba0; archive = "<IDEArchive: 0x60001d8dcaf0>", distributionMethod="<IDEDistributionMethodDevelopmentSigned: 0x60000b1a7fc0>", team="<IDEProvisioningDisambiguatableBasicTeam: 0x600016dd03c0; teamID='9N8RPLXA4W', teamName='CENTRE FOR DEVELOPMENT OF ADVANCED COMPUTING', teamType='Company', username='mkchaithanya@cdac.in', isFreeProvisioningTeam='0'>">
+	<IDEDistributionContext: 0x3266f6cd0; archive = "<IDEArchive: 0x60001d8dcaf0>", distributionMethod="<IDEDistributionMethodDevelopmentSigned: 0x60000b1a7fc0>", team="<IDEProvisioningDisambiguatableBasicTeam: 0x600016dd03c0; teamID='9N8RPLXA4W', teamName='CENTRE FOR DEVELOPMENT OF ADVANCED COMPUTING', teamType='Company', username='mkchaithanya@cdac.in', isFreeProvisioningTeam='0'>">
+	<IDEDistributionContext: 0x179d50b90; archive = "<IDEArchive: 0x60001d8dcaf0>", distributionMethod="<IDEDistributionMethodDevelopmentSigned: 0x60000b1a7fc0>", team="<IDEProvisioningDisambiguatableBasicTeam: 0x600016dd03c0; teamID='9N8RPLXA4W', teamName='CENTRE FOR DEVELOPMENT OF ADVANCED COMPUTING', teamType='Company', username='mkchaithanya@cdac.in', isFreeProvisioningTeam='0'>">
+	<IDEDistributionContext: 0x340a3c0a0; archive = "<IDEArchive: 0x60001d8dcaf0>", distributionMethod="<IDEDistributionMethodDevelopmentSigned: 0x60000b1a7fc0>", team="<IDEProvisioningDisambiguatableBasicTeam: 0x600016dd03c0; teamID='9N8RPLXA4W', teamName='CENTRE FOR DEVELOPMENT OF ADVANCED COMPUTING', teamType='Company', username='mkchaithanya@cdac.in', isFreeProvisioningTeam='0'>">
+	<IDEDistributionContext: 0x3836b48c0; archive = "<IDEArchive: 0x60001d8dcaf0>", distributionMethod="<IDEDistributionMethodDevelopmentSigned: 0x60000b1a7fc0>", team="(null)">
+	<IDEDistributionContext: 0x360cfaa90; archive = "<IDEArchive: 0x60001d8dcaf0>", distributionMethod="<IDEDistributionMethodDevelopmentSigned: 0x60000b1a7fc0>", team="(null)">
+	<IDEDistributionContext: 0x36ac74280; archive = "<IDEArchive: 0x60001d8dcaf0>", distributionMethod="<IDEDistributionMethodDevelopmentSigned: 0x60000b1a7fc0>", team="(null)">
+	<IDEDistributionContext: 0x340c11570; archive = "<IDEArchive: 0x60001d8dcaf0>", distributionMethod="<IDEDistributionMethodDevelopmentSigned: 0x60000b1a7fc0>", team="(null)">
+	<IDEDistributionContext: 0x382aa6620; archive = "<IDEArchive: 0x60001d8dcaf0>", distributionMethod="(null)", team="(null)">
+	<IDEDistributionContext: 0x32667ca60; archive = "<IDEArchive: 0x60001d8dcaf0>", distributionMethod="(null)", team="(null)">
+	<IDEDistributionContext: 0x360d601c0; archive = "<IDEArchive: 0x60001d8dcaf0>", distributionMethod="(null)", team="(null)">
+</IDEDistributionProcessingPipelineContext: 0x3278a3c30>
+2026-04-02 09:30:58 +0000  Processing step: IDEDistributionCreateDestRootStep
+2026-04-02 09:30:58 +0000  Processing step: IDEDistributionCopyItemStep
+2026-04-02 09:30:58 +0000  Running /usr/bin/ditto '-V' '/Users/c-dac/Library/Developer/Xcode/Archives/2026-04-02/pdftextdetected 02-04-26, 3.00 PM.xcarchive/Products/Applications/pdftextdetected.app' '/var/folders/3r/srblw_ld0gd0hh27ml_xrm300000gn/T/XcodeDistPipeline.~~~1O2N2O/Root/Payload/pdftextdetected.app'
+2026-04-02 09:30:58 +0000  >>> Copying /Users/c-dac/Library/Developer/Xcode/Archives/2026-04-02/pdftextdetected 02-04-26, 3.00 PM.xcarchive/Products/Applications/pdftextdetected.app 
+2026-04-02 09:30:58 +0000  copying file ./_CodeSignature/CodeResources ... 
+2026-04-02 09:30:58 +0000  2111 bytes for ./_CodeSignature/CodeResources
+2026-04-02 09:30:58 +0000  copying file ./pdftextdetected ... 
+2026-04-02 09:30:58 +0000  150208 bytes for ./pdftextdetected
+2026-04-02 09:30:58 +0000  copying file ./embedded.mobileprovision ... 
+2026-04-02 09:30:58 +0000  47721 bytes for ./embedded.mobileprovision
+2026-04-02 09:30:58 +0000  copying file ./Info.plist ... 
+2026-04-02 09:30:58 +0000  1489 bytes for ./Info.plist
+2026-04-02 09:30:58 +0000  copying file ./PkgInfo ... 
+2026-04-02 09:30:58 +0000  8 bytes for ./PkgInfo
+2026-04-02 09:30:58 +0000  /usr/bin/ditto exited with 0
+2026-04-02 09:30:58 +0000  Processing step: IDEDistributionEmbedProfileStep
+2026-04-02 09:30:58 +0000  Processing step: IDEDistributionInfoPlistStep
+2026-04-02 09:30:58 +0000  Skipping step: IDEDistributionInfoPlistStep because it said so
+2026-04-02 09:30:58 +0000  Processing step: IDEDistributionAppThinningPlistStep
+2026-04-02 09:30:58 +0000  Skipping step: IDEDistributionAppThinningPlistStep because it said so
+2026-04-02 09:30:58 +0000  Processing step: IDEDistributionSymbolsStep
+2026-04-02 09:30:58 +0000  Skipping step: IDEDistributionSymbolsStep because it said so
+2026-04-02 09:30:58 +0000  Processing step: IDEDistributionAppThinningStep
+2026-04-02 09:30:58 +0000  Skipping step: IDEDistributionAppThinningStep because it said so
+2026-04-02 09:30:58 +0000  Processing step: IDEDistributionArchThinningStep
+2026-04-02 09:30:58 +0000  Archs to thin for item /Users/c-dac/Library/Developer/Xcode/Archives/2026-04-02/pdftextdetected 02-04-26, 3.00 PM.xcarchive/Products/Applications/pdftextdetected.app are []
+2026-04-02 09:30:58 +0000  Processing step: IDEDistributionODRStep
+2026-04-02 09:30:58 +0000  Processing step: IDEDistributionStripXattrsStep
+2026-04-02 09:30:58 +0000  Skipping stripping extended attributes because the codesign step will strip them.
+2026-04-02 09:30:58 +0000  Processing step: IDEDistributionCodesignStep
+2026-04-02 09:30:58 +0000  Entitlements for <IDEDistributionItem: 0x6000256708a0; bundleID='cdacHyderabad.pdftextdetected', path='<DVTFilePath:0x60001d88b950:'/Users/c-dac/Library/Developer/Xcode/Archives/2026-04-02/pdftextdetected 02-04-26, 3.00 PM.xcarchive/Products/Applications/pdftextdetected.app'>', codeSigningInfo='<_DVTCodeSigningInformation_Path: 0x6000256315c0; isSigned='1', isAdHocSigned='0', signingCertificate='<DVTSigningCertificate: 0x6000089686c0; name='Apple Development: Krishna Chaitanya Manikonda (XGVT5D87D4)', hash='8505117E5BBA2769C0E02322DCA7E41D34604259', serialNumber='695FE7674EE5522A7B1D9C57FB70141A', certificateKinds='(
+    "1.2.840.113635.100.6.1.12",
+    "1.2.840.113635.100.6.1.2"
+), issueDate='2025-12-03 09:39:59 +0000''>', entitlements='{
+    "application-identifier" = "9N8RPLXA4W.cdacHyderabad.pdftextdetected";
+    "com.apple.developer.team-identifier" = 9N8RPLXA4W;
+    "get-task-allow" = 1;
+}', teamID='9N8RPLXA4W', identifier='cdacHyderabad.pdftextdetected', executablePath='<DVTFilePath:0x600025772940:'/Users/c-dac/Library/Developer/Xcode/Archives/2026-04-02/pdftextdetected 02-04-26, 3.00 PM.xcarchive/Products/Applications/pdftextdetected.app/pdftextdetected'>', hardenedRuntime='0'>'>: {
+    "application-identifier" = "9N8RPLXA4W.cdacHyderabad.pdftextdetected";
+    "com.apple.developer.team-identifier" = 9N8RPLXA4W;
+    "get-task-allow" = 1;
+}
+2026-04-02 09:30:58 +0000  Associated App Clip Identifiers Filter: Skipping because "com.apple.developer.associated-appclip-app-identifiers" is not present
+2026-04-02 09:30:58 +0000  Entitlements for <IDEDistributionItem: 0x6000256708a0; bundleID='cdacHyderabad.pdftextdetected', path='<DVTFilePath:0x60001d88b950:'/Users/c-dac/Library/Developer/Xcode/Archives/2026-04-02/pdftextdetected 02-04-26, 3.00 PM.xcarchive/Products/Applications/pdftextdetected.app'>', codeSigningInfo='<_DVTCodeSigningInformation_Path: 0x6000256315c0; isSigned='1', isAdHocSigned='0', signingCertificate='<DVTSigningCertificate: 0x6000089686c0; name='Apple Development: Krishna Chaitanya Manikonda (XGVT5D87D4)', hash='8505117E5BBA2769C0E02322DCA7E41D34604259', serialNumber='695FE7674EE5522A7B1D9C57FB70141A', certificateKinds='(
+    "1.2.840.113635.100.6.1.12",
+    "1.2.840.113635.100.6.1.2"
+), issueDate='2025-12-03 09:39:59 +0000''>', entitlements='{
+    "application-identifier" = "9N8RPLXA4W.cdacHyderabad.pdftextdetected";
+    "com.apple.developer.team-identifier" = 9N8RPLXA4W;
+    "get-task-allow" = 1;
+}', teamID='9N8RPLXA4W', identifier='cdacHyderabad.pdftextdetected', executablePath='<DVTFilePath:0x600025772940:'/Users/c-dac/Library/Developer/Xcode/Archives/2026-04-02/pdftextdetected 02-04-26, 3.00 PM.xcarchive/Products/Applications/pdftextdetected.app/pdftextdetected'>', hardenedRuntime='0'>'> are: {
+    "application-identifier" = "9N8RPLXA4W.cdacHyderabad.pdftextdetected";
+    "com.apple.developer.team-identifier" = 9N8RPLXA4W;
+    "get-task-allow" = 1;
+}
+2026-04-02 09:30:58 +0000  Writing entitlements for <IDEDistributionItem: 0x6000256708a0; bundleID='cdacHyderabad.pdftextdetected', path='<DVTFilePath:0x60001d88b950:'/Users/c-dac/Library/Developer/Xcode/Archives/2026-04-02/pdftextdetected 02-04-26, 3.00 PM.xcarchive/Products/Applications/pdftextdetected.app'>', codeSigningInfo='<_DVTCodeSigningInformation_Path: 0x6000256315c0; isSigned='1', isAdHocSigned='0', signingCertificate='<DVTSigningCertificate: 0x6000089686c0; name='Apple Development: Krishna Chaitanya Manikonda (XGVT5D87D4)', hash='8505117E5BBA2769C0E02322DCA7E41D34604259', serialNumber='695FE7674EE5522A7B1D9C57FB70141A', certificateKinds='(
+    "1.2.840.113635.100.6.1.12",
+    "1.2.840.113635.100.6.1.2"
+), issueDate='2025-12-03 09:39:59 +0000''>', entitlements='{
+    "application-identifier" = "9N8RPLXA4W.cdacHyderabad.pdftextdetected";
+    "com.apple.developer.team-identifier" = 9N8RPLXA4W;
+    "get-task-allow" = 1;
+}', teamID='9N8RPLXA4W', identifier='cdacHyderabad.pdftextdetected', executablePath='<DVTFilePath:0x600025772940:'/Users/c-dac/Library/Developer/Xcode/Archives/2026-04-02/pdftextdetected 02-04-26, 3.00 PM.xcarchive/Products/Applications/pdftextdetected.app/pdftextdetected'>', hardenedRuntime='0'>'> to: /var/folders/3r/srblw_ld0gd0hh27ml_xrm300000gn/T/XcodeDistPipeline.~~~1O2N2O/entitlements~~~Y1GOWJ
+2026-04-02 09:30:58 +0000  invoking codesign: <NSConcreteTask: 0x60001d2870c0; launchPath='/usr/bin/codesign', arguments='(
+    "-f",
+    "-s",
+    8505117E5BBA2769C0E02322DCA7E41D34604259,
+    "--entitlements",
+    "/var/folders/3r/srblw_ld0gd0hh27ml_xrm300000gn/T/XcodeDistPipeline.~~~1O2N2O/entitlements~~~Y1GOWJ",
+    "--preserve-metadata=identifier,flags,runtime,launch-constraints,library-constraints",
+    "--generate-entitlement-der",
+    "--strip-disallowed-xattrs",
+    "-vvv",
+    "/var/folders/3r/srblw_ld0gd0hh27ml_xrm300000gn/T/XcodeDistPipeline.~~~1O2N2O/Root/Payload/pdftextdetected.app"
+)'>
+2026-04-02 09:30:59 +0000  codesign output: /var/folders/3r/srblw_ld0gd0hh27ml_xrm300000gn/T/XcodeDistPipeline.~~~1O2N2O/Root/Payload/pdftextdetected.app: replacing existing signature
+/var/folders/3r/srblw_ld0gd0hh27ml_xrm300000gn/T/XcodeDistPipeline.~~~1O2N2O/Root/Payload/pdftextdetected.app: signed app bundle with Mach-O thin (arm64) [cdacHyderabad.pdftextdetected]
+2026-04-02 09:30:59 +0000  Processing step: IDEDistributionZipODRItemStep
+2026-04-02 09:30:59 +0000  Skipping step: IDEDistributionZipODRItemStep because it said so
+2026-04-02 09:30:59 +0000  Processing step: IDEDistributionCreateIPAStep
+2026-04-02 09:30:59 +0000  Running /usr/bin/ditto '-V' '-c' '-k' '--norsrc' '/var/folders/3r/srblw_ld0gd0hh27ml_xrm300000gn/T/XcodeDistPipeline.~~~1O2N2O/Root' '/var/folders/3r/srblw_ld0gd0hh27ml_xrm300000gn/T/XcodeDistPipeline.~~~1O2N2O/Packages/pdftextdetected.ipa'
+2026-04-02 09:30:59 +0000  >>> Copying /var/folders/3r/srblw_ld0gd0hh27ml_xrm300000gn/T/XcodeDistPipeline.~~~1O2N2O/Root 
+2026-04-02 09:30:59 +0000  copying file ./Payload/pdftextdetected.app/_CodeSignature/CodeResources ... 
+2026-04-02 09:30:59 +0000  2111 bytes for ./Payload/pdftextdetected.app/_CodeSignature/CodeResources
+2026-04-02 09:30:59 +0000  copying file ./Payload/pdftextdetected.app/pdftextdetected ... 
+2026-04-02 09:30:59 +0000  150208 bytes for ./Payload/pdftextdetected.app/pdftextdetected
+2026-04-02 09:30:59 +0000  copying file ./Payload/pdftextdetected.app/embedded.mobileprovision ... 
+2026-04-02 09:30:59 +0000  47721 bytes for ./Payload/pdftextdetected.app/embedded.mobileprovision
+2026-04-02 09:30:59 +0000  copying file ./Payload/pdftextdetected.app/Info.plist ... 
+2026-04-02 09:30:59 +0000  1489 bytes for ./Payload/pdftextdetected.app/Info.plist
+2026-04-02 09:30:59 +0000  copying file ./Payload/pdftextdetected.app/PkgInfo ... 
+2026-04-02 09:30:59 +0000  8 bytes for ./Payload/pdftextdetected.app/PkgInfo
+2026-04-02 09:30:59 +0000  /usr/bin/ditto exited with 0
+2026-04-02 09:30:59 +0000  Processing step: IDEDistributionAppStoreInformationStep
+2026-04-02 09:30:59 +0000  Skipping step: IDEDistributionAppStoreInformationStep because it said so
+2026-04-02 09:30:59 +0000  Processing step: IDEDistributionGenerateProcessedDistributionItems
+2026-04-02 09:30:59 +0000  IDEDistributionItem init <DVTFilePath:0x60001d84ce70:'/var/folders/3r/srblw_ld0gd0hh27ml_xrm300000gn/T/XcodeDistPipeline.~~~1O2N2O/Root/Payload/pdftextdetected.app'>
+2026-04-02 09:30:59 +0000  Processing step: IDEDistributionCreateManifestStep
